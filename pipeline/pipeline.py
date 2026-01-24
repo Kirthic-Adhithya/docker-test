@@ -9,6 +9,7 @@ df = pd.DataFrame({
     "day": [1, 2],
     "passengers": [3, 4]
     })
+print(df.head())
 
 df["month"] = month
 
