@@ -42,6 +42,7 @@ parse_dates = [
 @click.option('--month', type=int, default=1, help='Month for data')
 @click.option('--target-table', default='yellow_taxi_data', help='Target table name')
 @click.option('--chunksize', type=int, default=100000, help='Chunk size for reading CSV')
+
 def run(pg_user, pg_pass, pg_host, pg_port, pg_db, year, month, target_table, chunksize):
 
     prefix = 'https://github.com/DataTalksClub/nyc-tlc-data/releases/download/yellow'
