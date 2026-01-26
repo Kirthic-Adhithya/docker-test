@@ -1,4 +1,4 @@
-#Homework 1
+# Homework 1
 
 Question 1:
 ```
@@ -42,7 +42,7 @@ volumes:
   pgadmin_data:
 ```
 
-#After prepping the database:
+### After prepping the database:
 
 Question 3:
 ```
